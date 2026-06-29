@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SkyCast AI</title>
+
+    <link rel="stylesheet"
+          href="style2.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<!-- ===================================== -->
+<!-- NAVBAR -->
+<!-- ===================================== -->
+
+<nav>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-cloud-sun"></i>
+
+        <h2>SkyCast AI</h2>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+                type="text"
+                id="inputField"
+                placeholder="Search city...">
+
+        <button id="searchBtn">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </button>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ===================================== -->
+<!-- HERO SECTION -->
+<!-- ===================================== -->
+
+<section class="hero">
+
+    <div class="weather-main-card">
+
+        <!-- LEFT -->
+
+        <div class="left">
+
+            <h1 id="cityName">
+
+                New Delhi
+
+            </h1>
+
+            <p id="currentDate">
+
+                Sunday, 29 June
+
+            </p>
+
+            <h2 id="temperature">
+
+                31°C
+
+            </h2>
+
+            <h3 id="weatherMain">
+
+                Broken Clouds
+
+            </h3>
+
+            <span id="feelsLike">
+
+                Feels Like 35°C
+
+            </span>
+
+        </div>
+
+
+
+        <!-- RIGHT -->
+
+        <div class="right">
+
+            <i
+                    id="weatherIcon"
+                    class="fa-solid fa-cloud-sun weather-icon"></i>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ===================================== -->
+<!-- WEATHER STATS -->
+<!-- ===================================== -->
+
+<section class="stats-section">
+
+
+
+    <!-- HUMIDITY -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-droplet"></i>
+
+        <h3>Humidity</h3>
+
+        <p id="humidity">
+
+            68%
+
+        </p>
+
+    </div>
+
+
+
+    <!-- WIND -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-wind"></i>
+
+        <h3>Wind</h3>
+
+        <p id="wind">
+
+            12 km/h
+
+        </p>
+
+    </div>
+
+
+
+    <!-- PRESSURE -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-temperature-half"></i>
+
+        <h3>Pressure</h3>
+
+        <p id="pressure">
+
+            1008 hPa
+
+        </p>
+
+    </div>
+
+
+
+    <!-- VISIBILITY -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-eye"></i>
+
+        <h3>Visibility</h3>
+
+        <p id="visibility">
+
+            8 km
+
+        </p>
+
+    </div>
+
+
+
+    <!-- UV INDEX -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-sun"></i>
+
+        <h3>UV Index</h3>
+
+        <p id="uvIndex">
+
+            N/A
+
+        </p>
+
+    </div>
+
+
+
+    <!-- AQI -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-leaf"></i>
+
+        <h3>AQI</h3>
+
+        <p id="aqi">
+
+            N/A
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SUNRISE -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-sunrise"></i>
+
+        <h3>Sunrise</h3>
+
+        <p id="sunrise">
+
+            05:30 AM
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SUNSET -->
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-sunset"></i>
+
+        <h3>Sunset</h3>
+
+        <p id="sunset">
+
+            06:45 PM
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================== -->
+<!-- WEATHER NEWS -->
+<!-- ===================================== -->
+
+<section class="news-section">
+
+    <div class="section-title">
+
+        <h2>
+            <i class="fa-solid fa-newspaper"></i>
+            Weather News
+        </h2>
+
+        <p>
+            Latest Weather Updates
+        </p>
+
+    </div>
+
+    <div
+        class="news-container"
+        id="newsContainer">
+
+    </div>
+
+</section>
+
+
+
+<!-- ===================================== -->
+<!-- AI WEATHER ASSISTANT -->
+<!-- ===================================== -->
+
+<!-- ===================================== -->
+<!-- AI WEATHER ASSISTANT -->
+<!-- ===================================== -->
+
+<section class="chatbot-section">
+
+    <div class="section-title">
+
+        <h2>
+
+            <i class="fa-solid fa-robot"></i>
+
+            AI Weather Assistant
+
+        </h2>
+
+        <p>
+
+            Ask anything about today's weather.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="chat-container">
+
+        <div
+            class="chat-box"
+            id="chatBox">
+
+            <div class="bot-message">
+
+                👋 Hello! I'm your AI Weather Assistant.
+
+                <br><br>
+
+                I already know today's weather of your selected city.
+
+                <br><br>
+
+                Ask me anything like:
+
+                <br><br>
+
+                • Will it rain today?
+
+                <br>
+
+                • Should I carry an umbrella?
+
+                <br>
+
+                • Is it hot outside?
+
+                <br>
+
+                • What clothes should I wear?
+
+                <br>
+
+                • Give me today's weather summary.
+
+            </div>
+
+        </div>
+
+
+
+        <div class="chat-input">
+
+            <input
+
+                    type="text"
+
+                    id="chatInput"
+
+                    placeholder="Ask something about today's weather...">
+
+            <button
+
+                    id="chatSendBtn">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================== -->
+<!-- FOOTER -->
+<!-- ===================================== -->
+
+<footer>
+
+    <p>
+
+        © 2026 SkyCast AI | Powered by OpenWeather API
+
+    </p>
+
+</footer>
+
+
+
+<!-- ===================================== -->
+<!-- SCRIPT -->
+<!-- ===================================== -->
+
+<script src="script3.js"></script>
+
+</body>
+
+</html>
